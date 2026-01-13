@@ -32,7 +32,6 @@ header {
 .header-content {
     display: flex;
     justify-content: space-between;
-
     align-items: center;
     flex-wrap: wrap;
 }
@@ -107,7 +106,6 @@ section {
     border-radius: 8px;
 }
 
-
 .category-section {
     margin-bottom: 2rem;
 }
@@ -118,36 +116,10 @@ section {
     padding-bottom: 0.5rem;
 }
 
-.dishes {
-    object-fit: cover;
-}
-
-button {
-    background-color: #ff0800;
-    color: white;
-    border: none;
-    padding: 0.5rem 1rem;
-    cursor: pointer;
-    border-radius: 4px;
-}
-
 .Wlink{
     text-decoration: none;
-
 }
 
-button:hover {
-    background-color: #ff0800;
-}
-
-.remove-btn {
-    background-color: #ff0800;
-    margin-left: 0.5rem;
-}
-
-.remove-btn:hover {
-    background-color: #ff0800;
-}
 
 #cart {
     background: white;
